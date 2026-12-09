@@ -1,7 +1,7 @@
 # Hunter Annan
 
 <!-- GARMIN_STATS:START -->
-I last did an indoor cycle on 3 December 2026.
+I last did some indoor rowing today.
 <!-- GARMIN_STATS:END -->
 
 ## Activities I've logged so far this year
