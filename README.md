@@ -1,7 +1,7 @@
 # Hunter Annan
 
 <!-- GARMIN_STATS:START -->
-I last went for a walk yesterday.
+I last did some indoor rowing today.
 <!-- GARMIN_STATS:END -->
 
 ## Activities I've logged so far this year
