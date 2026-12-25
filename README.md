@@ -1,7 +1,7 @@
 # Hunter Annan
 
 <!-- GARMIN_STATS:START -->
-I last did some indoor rowing on 22 December 2026.
+I last went for a run yesterday.
 <!-- GARMIN_STATS:END -->
 
 ## Activities I've logged so far this year
